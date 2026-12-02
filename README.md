@@ -1,6 +1,6 @@
 # GrimKeep - Чаша Костей (Lite + Full, .CT и сохранение)
 
-[Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/grimkeep/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo)
+[Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/grimkeep/) · [Полная версия на Boosty (ранний доступ до 16.12.2026)](https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81) · [Lite, .CT и сейв на Boosty](https://boosty.to/cd_tixo/posts/ac8b2b04-c136-4dc1-bd39-1ac0ff356d04) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 Внутриигровое мод-меню на русском языке для **GrimKeep** (`v1.0.4973`, Steam): живой стол костей, 10 видов особых костей, русский Гримуар из 296 реликвий и навыков, режиссёр боя и карты.
 
@@ -68,4 +68,6 @@
 ## Ссылки
 
 - Страница игры и видео-демо: https://neoru-droid.github.io/games/grimkeep/
+- Полная версия «Чаша Костей Full» на Boosty (ранний доступ 14 дней, откроется 16.12.2026): https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81
+- Открытый пост Boosty (Lite, таблица `.CT` и сейв): https://boosty.to/cd_tixo/posts/ac8b2b04-c136-4dc1-bd39-1ac0ff356d04
 - Новости и обновления под патчи в Telegram: https://t.me/neoru_droid
