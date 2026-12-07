@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/grimkeep/)
 
 # GrimKeep - Dice Cup v1.1
 
 In-game dice tray, combo calculator, and sandbox overlay (`winhttp.dll`) for **GrimKeep** (`v1.0.4973+`, Steam), plus a Cheat Engine table (`.CT`) and starter save (`PlayerSaveData.json`). Supports instant English and Russian language switching inside the overlay, Steam Deck `80% / 100% / 125%` scale, gamepad `L3 + R3`, and `Alt+0` full reset. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/grimkeep/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/grimkeep-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81)
 
 ![Dice Cup v1.1 - Live Dice Table and Combo Calculator](docs/screenshots/mod_01_dice_live.png)
 
@@ -58,7 +62,6 @@ Delete `winhttp.dll` (and optional `grimkeep_dicecup.ini`) from the game folder.
 
 - [GitHub Releases](https://github.com/neoru-droid/grimkeep-mod-ru/releases/latest)
 - [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/grimkeep/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (optional voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -71,6 +74,10 @@ Author: **neoru-droid**
 # GrimKeep - Чаша Костей v1.1
 
 Сделал Чашу Костей (`winhttp.dll`) для **GrimKeep** (`v1.0.4973+`, Steam), плюс таблицу Cheat Engine (`.CT`) и стартовое сохранение (`PlayerSaveData.json`). Внутри окна переключаются русский и английский язык, есть масштаб `80% / 100% / 125%` под Steam Deck, вызов с геймпада по `L3 + R3` и полный сброс по `Alt+0`. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/grimkeep/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/grimkeep-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Чаша Костей v1.1 - стол костей и расчёт комбинаций](docs/screenshots/mod_01_dice_live.png)
 
